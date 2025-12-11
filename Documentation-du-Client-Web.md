@@ -31,7 +31,7 @@ Le style est intégré (inline ou via une balise `<style>`) directement dans le 
 * **Thème** : Utilisation d'un thème sombre (Dark Mode, défini par des variables CSS comme `--primary-bg: #121212`) pour une meilleure lisibilité et un aspect professionnel.
 * **Conception Responsive** :
     * Le layout utilise intensivement les propriétés **`flexbox`** pour ajuster dynamiquement l'agencement des éléments.
-    * Les **Media Queries** sont utilisées pour réorganiser le Dashboard (par exemple, le déplacer sous le flux vidéo sur les petits écrans).
+    * Les **Media Queries** sont utilisées pour réorganiser l'interface (par exemple, le déplacer sous le flux vidéo sur les petits écrans).
     * L'interface est optimisée pour le tactile (tablette) grâce à la balise Meta Viewport (`user-scalable=no`).
 
 ## 4. Logique JavaScript (Interactivité)
