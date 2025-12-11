@@ -7,7 +7,7 @@ Le client est une interface web responsive fournie par le template **`HTML_TEMPL
 L'interface est conçue et adaptée à tout type d'appareil mais spécifique aux tablettes et se divise en deux zones principales :
 
 * **Zone d'Affichage** : Contient l'élément `<img id="stream-img">` qui charge le flux MJPEG de `/stream`.
-* **Zone de Contrôle** : Inclut le bouton **"Start"** qui se désactive lorsqu'on clique dessus et fait apparaitre les boutons  **"Pause"** et **"Stop"**. Puis lorsqu'on clique sur le bouton **"Pause"**,le bouton **"Reprendre"** apparait pour relancer l'enregistrement, par la suite un bouton **"Stop"** qui lorsqu'on clique dessus, enregistre et sauvegarde l'enregistrement automatiquement dans Archives où on peut aller visualiser et télécharger en local ou bien supprimer. Et enfin le bouton**"Clip"** prévu pour les différentes actions passées il y'a 5s et 1s après le clic ainsi qu'un bouton **"Archives"** pour accéder aux enregistrements et aux clips vidéos de 6s éffectués.
+* **Zone de Contrôle** : Inclut le bouton **"Start"** qui se désactive lorsqu'on clique dessus et fait apparaitre les boutons  **"Pause"** et **"Stop"**. Puis lorsqu'on clique sur le bouton **"Pause"**,le bouton **"Reprendre"** apparait pour relancer l'enregistrement, par la suite un bouton **"Stop"** qui lorsqu'on clique dessus enregistre et sauvegarde l'enregistrement automatiquement dans Archives où on peut aller visualiser et télécharger en local ou bien supprimer. Et enfin le bouton **"Clip"** prévu pour les différentes actions passées il y'a 5s et 1s après le clic ainsi qu'un bouton **"Archives"** pour accéder aux enregistrements et aux clips vidéos de 6s éffectués.
 
 ## 2. Style CSS (Présentation)
 
