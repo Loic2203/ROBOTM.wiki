@@ -22,7 +22,7 @@ Voici la représentation des connexions matérielles de notre robot :
 
 <img width="730" height="453" alt="ZLBTRjCm5BxtKnoAn5g9Tjq64ze5cd5NLc1grLHCGvEGbvorrc8xSfon2V4-z3dwOXoxJSX5aUXLwk_dEz-npqildQzqpbvaUAyC0XUBwVoxc7wPpk4bvyCXvmsMt2IBYwiQF3aHeWLUyldeciylQdWy5kBqbB7oGPb2Egb1fjuw-Cc0VXza-h1qjZAPiBbrxTY8ZwtnM-J7Idbalre-gTM5DMZyVgzwpFypCpR3V_ZKZVOwtUN49YVcbSy" src="https://github.com/user-attachments/assets/8e45d24e-93a8-4600-9ba8-5ff930bdec14" />
 
----![alt](url)
+
 
 ## 3. Flux de Données du Streaming
 
