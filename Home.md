@@ -11,7 +11,7 @@ Le système repose sur une architecture matérielle précise pour séparer les t
 | :--- | :--- | :--- |
 | **Raspberry Pi 5** | Nœud de calcul et serveur web (Flask). | Cœur du système. |
 | **Hailo AI card** | Exécute le modèle YOLOv11 (`yolo11n.hef`) pour l'inférence. | GPIO/PCIe. |
-| **Caméra CSI 0 (Fixe)** | Grand angle, dédiée à l'analyse de scène (Détection). | Câble CSI. |
+| **Caméra CSI 0 (Détection)** | Grand angle, dédiée à l'analyse de scène (Détection). | Câble CSI. |
 | **Caméra CSI 1 (PTZ)** | Téléobjectif, dédiée à la diffusion et au Suivi PTZ. | Câble CSI + Moteur. |
 | **Servo Driver HAT** | Contrôle des angles Pan/Tilt de la Caméra 1. | I2C/GPIO. |
 
