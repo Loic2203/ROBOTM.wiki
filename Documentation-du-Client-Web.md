@@ -50,7 +50,7 @@ Le script JS gère la dynamique de l'interface sans rechargement de page.
 * **Robustesse UX** : Le JavaScript gère l'état du bouton pour éviter les clics multiples. Il désactive le bouton jusqu'à ce que la réponse du serveur (confirmant la fin de la sauvegarde du clip pré-événementiel) soit reçue.
 * **Gestion des Erreurs** : Le code inclut des gestionnaires d'erreurs (`.catch()`) pour prévenir l'utilisateur (par exemple via la console) si la requête API échoue.
 
-Le JavaScript gère dynamiquement l'affichage des boutons en fonction de l'état d'enregistrement actuel, en envoyant des requêtes aux API du serveur Flask (`video_recorder.py`).
+Le JavaScript gère dynamiquement l'affichage des boutons en fonction de l'état d'enregistrement actuel,envoyant des requêtes aux API du serveur Flask (`video_recorder.py`).
 
 | État du Bouton (Initial) | Action du Client | Nouvel État (Boutons Affichés) | Rôle Serveur (`video_recorder.py`) |
 | :--- | :--- | :--- | :--- |
