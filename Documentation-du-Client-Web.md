@@ -8,7 +8,7 @@ L'interface est conçue comme un tableau de bord minimaliste et se divise en tro
 
 * **Zone d'Affichage** : Contient l'élément `<img id="stream-img">` qui charge le flux MJPEG de `/stream`.
 * **Dashboard Statut** : Affiche le mode de suivi actif (`/status`) et le nombre de détections.
-* **Zone de Contrôle** : Inclut le bouton **"Start"**, **"Pause"**,**"Stop"**,**"Clip"** et un bouton Archive pour accéder aux enregistrements et aux clips vidéos de 6s éffectués.
+* **Zone de Contrôle** : Inclut les boutons **"Start"**, **"Pause"**,**"Stop"**,**"Clip"** et un bouton **"Archives"** pour accéder aux enregistrements et aux clips vidéos de 6s éffectués.
 
 ## 2. Style CSS (Présentation)
 
