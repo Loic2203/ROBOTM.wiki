@@ -1,6 +1,6 @@
 # Documentation Détaillée du Programme Python (Serveur)
 
-Le programme Python (basé sur **Flask**) est le cerveau du système, exécuté sur le Raspberry Pi 5. Il orchestre l'intelligence artificielle (Hailo), le contrôle matériel de la caméra mobile (Pan), la gestion des deux flux vidéo, et l'interface de communication web.
+Le programme Python (basé sur **Flask**) est le cerveau du système, exécuté sur le Raspberry Pi 5. Il orchestre l'intelligence artificielle (Hailo), le contrôle matériel de la caméra mobile (Pan), la gestion du flux vidéo, et l'interface de communication web.
 
 ## 1. Le Cœur du Système : L'Orchestrateur (`main.py`)
 
@@ -26,13 +26,13 @@ Le mouvement de la Caméra 1 n'est pas une boucle simple, mais est géré par un
 
 ## 2. Module d'Intelligence Artificielle et Détection (`detector.py`)
 
-Ce module est responsable de l'analyse du flux de la **Caméra 0 (Fixe, Grand Angle)**, en déléguant les calculs lourds à l'accélérateur Hailo-8L.
+Ce module est responsable de l'analyse du flux de la **Caméra 0 (Fixe, Grand Angle)**, en déléguant les calculs lourds à l'accélérateur Hailo-8.
 
 ### 2.1 Pipeline GStreamer pour l'Inférence
 
 La détection est gérée par le SDK Hailo, qui construit en arrière-plan un pipeline GStreamer optimisé et "headless" (sans sortie vidéo) pour une performance maximale.
 
-* **`GStreamerDetectionApp`** : Classe du SDK Hailo qui orchestre la capture, l'inférence sur le modèle **YOLOv8s (`yolov8s.hef`)**, et la récupération des résultats.
+* **`GStreamerDetectionApp`** : Classe du SDK Hailo qui orchestre la capture, l'inférence sur le modèle **`yolov11m.hef`**, et la récupération des résultats.
 * **Callback** : Le `detector.py` fournit une fonction `app_callback` qui est appelée par le SDK chaque fois que de nouvelles détections sont disponibles.
 
 ### 2.2 Algorithme de Priorisation de la Cible (`_calculate_target_center`)
@@ -50,7 +50,6 @@ Afin que la caméra mobile suive l'action la plus pertinente, une hiérarchie de
 
 ## 3. Algorithmes de Suivi de Mouvement Cinématographique (`main.py`)
 
-Pour simuler un caméraman humain, le simple asservissement est remplacé par une logique de mouvement sophistiquée, entièrement paramétrable dans `settings.py`.
 
 ### 3.1 Inertie et Stabilité (La Cible Lissée)
 
@@ -102,7 +101,7 @@ Pour garantir la stabilité du système dans un environnement embarqué, plusieu
 ### 5.1 Script de Redémarrage (Exemple : `restart.sh`)
 
 Un script de lancement peut être utilisé pour garantir un environnement sain avant le démarrage :
-* **Nettoyage des Processus :** Utilisation de `pkill` ou `killall` pour supprimer les processus zombies potentiels (Python, GStreamer).
+* **Nettoyage des Processus :** Utilisation de `pkill` pour supprimer les processus zombies potentiels (Python, GStreamer).
 * **Réinitialisation Matérielle Hailo (si nécessaire) :** La commande `sudo hailortcli fw-control reset` peut être exécutée pour récupérer l'accélérateur Hailo après un plantage.
 
 ### 5.2 Arrêt Ordonné (`stop()` dans main.py)
