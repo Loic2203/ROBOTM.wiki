@@ -1,4 +1,4 @@
-# 🌐 Documentation du Client de Streaming (HTML/CSS/JS)
+#  Documentation du Client de Streaming (HTML/CSS/JS)
 
 Le client est une interface web responsive fournie par le template **`HTML_TEMPLATE`** (`templates.py`), conçue pour être consultée sur tablette ou grand écran.
 
