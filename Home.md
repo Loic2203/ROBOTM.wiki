@@ -1,4 +1,4 @@
-#Architecture du Système de Suivi de mouvement
+# Architecture du Système de Suivi de mouvement
 
 Ce projet implémente un système de suivi vidéo autonome pour plateforme embarquée (Raspberry Pi 5) utilisant l'accélérateur d'IA Hailo-8. L'objectif principal est de suivre le mouvement (personnes, ballon) et d'utiliser une caméra Pan-Tilt-Zoom (PTZ) pour suivre la cible, tout en diffusant le flux sur une interface web.
 
