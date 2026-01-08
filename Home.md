@@ -20,8 +20,8 @@ Le système repose sur une architecture matérielle précise pour séparer les t
 
 Le flux vidéo est géré par deux pipelines distincts :
 
-  a.  **Pipeline Détection (`detector.py`)** : Caméra 0 $\rightarrow$ GStreamer $\rightarrow$ Hailo $\rightarrow$ Détection des coordonnées.
-  b.  **Pipeline Streaming/PTZ (`main.py`)** : Caméra 1 $\rightarrow$ Picamera2 $\rightarrow$ Buffer/Enregistreur $\rightarrow$ Serveur Flask.
+  **Pipeline Détection (`detector.py`)** : Caméra 0 $\rightarrow$ GStreamer $\rightarrow$ Hailo $\rightarrow$ Détection des coordonnées.
+  **Pipeline Streaming/PTZ (`main.py`)** : Caméra 1 $\rightarrow$ Picamera2 $\rightarrow$ Buffer/Enregistreur $\rightarrow$ Serveur Flask.
 
 La diffusion vers le client se fait via un flux **Motion JPEG (MJPEG)** sur la route `/stream`.
 
