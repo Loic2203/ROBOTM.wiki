@@ -22,7 +22,7 @@ Le flux vidéo est géré par deux pipelines distincts :
 
   1.** (`detector.py`)** : Caméra 0 $\rightarrow$ GStreamer $\rightarrow$ Hailo $\rightarrow$ Détection des coordonnées.
 
-  ## 2.** (`main.py`)** : Caméra 1 $\rightarrow$ Picamera2 $\rightarrow$ Buffer/Enregistreur $\rightarrow$ Serveur Flask.
+  # 2.** (`main.py`)** : Caméra 1 $\rightarrow$ Picamera2 $\rightarrow$ Buffer/Enregistreur $\rightarrow$ Serveur Flask.
 
 La diffusion vers le client se fait via un flux **Motion JPEG (MJPEG)** sur la route `/stream`.
 
