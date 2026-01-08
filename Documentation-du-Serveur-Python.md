@@ -60,7 +60,7 @@ Afin que la caméra mobile suive l'action la plus pertinente, une hiérarchie de
 ### 3.2 Patience à la Perte de Cible et Recherche Active
 
 * **Problème :** Si la cible est masquée brièvement, la caméra ne doit pas retourner au centre.
-* **Solution :** Une logique en 3 temps est implémentée :
+* **Solution :** Une logique en 2 temps est implémentée :
     1.  **Attente sur place :** Après la perte de la cible, la caméra reste immobile sur la dernière position connue pendant une durée configurable (`target_lost_wait_duration`).
     2.  **Balayage de recherche :** Si la cible ne réapparaît pas, la caméra entame un **retour très lent et doux** vers la position centrale, simulant un balayage de recherche.
     3.  **Interruption :** Si une nouvelle cible est détectée pendant le balayage, celui-ci est immédiatement interrompu pour commencer le suivi.
