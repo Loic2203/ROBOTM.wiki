@@ -46,7 +46,7 @@ Afin que la caméra mobile suive l'action la plus pertinente, une hiérarchie de
     * **Condition :** Ballon détecté, mais aucune personne à proximité.
 3.  **Priorité 3 (Minimale) : Suivi de la Moyenne des Positions des Joueurs.**
     * **Condition :** Uniquement des personnes détectées.
-    * **Méthode :** La cible est le barycentre des positions de toutes les personnes, assurant une vue générale du groupe.
+    * **Méthode :** La cible est le centre de gravité du centre des boarding box(cardrans vers autours des personnes détectées, assurant une vue générale du groupe.
 
 ## 3. Algorithmes de Suivi de Mouvement Cinématographique (`main.py`)
 
@@ -74,10 +74,6 @@ Afin que la caméra mobile suive l'action la plus pertinente, une hiérarchie de
     *   **Mouvements longs :** La caméra **accélère** progressivement jusqu'à sa vitesse maximale (`fast_smoothing_factor`), puis **décélère** naturellement en approchant de la cible.
 * **Paramètres :** `slow_move_threshold_pixels`, `slow_smoothing_factor`, `fast_smoothing_factor`.
 
-### 3.4 Correction de Dépassement (Anti-Overshoot)
-
-* **Problème :** À haute vitesse, la caméra peut dépasser sa cible à cause de la latence du système.
-* **Solution :** Le code détecte le moment exact du dépassement (quand le signe de l'erreur de position s'inverse). À cet instant, il force la vitesse de correction à devenir très lente, créant une manœuvre de **"réalignement doux"** au lieu d'un arrêt brusque.
 
 ## 4. Module d'Enregistrement et Streaming (`video_recorder.py`)
 
@@ -85,7 +81,7 @@ Ce module gère le flux de la **Caméra 1 (Motorisée)** pour le streaming web e
 
 ### 4.1 Buffer Circulaire et Clip Pré-événementiel
 
-* **Buffer Circulaire (`self.buffer`)** : Maintient un historique des **dernières secondes de vidéo** (environ 10 secondes à 20 FPS). La mise à jour est circulaire.
+* **Buffer Circulaire (`self.buffer`)** : Maintient un historique des **dernières secondes de vidéo** (environ 10 secondes). La mise à jour est circulaire.
 * **Fonction Clip Pré-événementiel** : La méthode `_real_clip_worker()`, appelée par l'API `/capture_clip`, crée un clip vidéo qui inclut les images stockées dans le buffer **juste avant** que l'utilisateur n'appuie sur le bouton, plus quelques secondes de direct.
 
 ### 4.2 Streaming MJPEG et Sécurité des Threads
