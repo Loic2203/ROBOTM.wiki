@@ -18,7 +18,7 @@ Le système démarre les services suivants dans un ordre précis et dans des thr
 
 ### 1.2 Boucle de Contrôle du Suivi ("Callback")
 
-Le mouvement de la Caméra 1 n'est pas une boucle simple, mais est géré par un **callback GStreamer (`_on_ptz_sample`)** qui s'exécute à chaque nouvelle image (~20 FPS). C'est le cœur temps réel du système.
+Le mouvement de la Caméra 1 n'est pas une boucle simple, mais est géré par un **callback GStreamer (`_on_ptz_sample`)** qui s'exécute à chaque nouvelle image. C'est le cœur temps réel du système.
 
 * **Lecture Cible** : Récupère en continu le `target_center` calculé par l'IA dans `detector.py`.
 * **Exécution de la Logique de Mouvement** : Applique un ensemble d'algorithmes (détaillés à la section 3) pour calculer un mouvement fluide et naturel.
